@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOR AMANAT ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Page 1 -->
+        <div id="page-1" class="page active">
+            <h1>HIII AMANAT 😊</h1>
+            <p>I HOPE YOU ARE DOING WELL.<br><br>I WNAT TO TELL YOU SOMETHING IMPORTANT...</p>
+            <button onclick="goToPage(2)">HIE 👋</button>
+        </div>
+
+        <!-- Page 2 -->
+        <div id="page-2" class="page">
+            <h2>JUST LISTEN FOR A SECOND... 😊</h2>
+            <p>IT'S BEEN ON MY MIND FOR A WHILE NOW,<br><br>AND I JUST HAD TO SHARE IT... 💭</p>
+            <button onclick="goToPage(3)">WHAT....? 😲</button>
+        </div>
+
+        <!-- Page 3 -->
+        <div id="page-3" class="page">
+            <h2>HOPE FOR A POSITIVE RESPONSE<br>FROM YOUR SIDE... 🤞</h2>
+            <button onclick="goToPage(4)">HAVE SOME PATIANCE 😅</button>
+        </div>
+
+        <!-- Page 4: Proposal -->
+        <div id="page-4" class="page proposal-page">
+            <div class="content-box">
+                <h1>I LIKE YOU AMANAT 💖</h1>
+                <h2>WHAT DO YOU SAY? 🥰</h2>
+                
+                <p style="font-size: 1rem; margin-bottom: 10px; font-weight: bold; color: #fff; text-shadow: 1px 1px 2px #000;">STEP 1: CHOOSE YOUR ANSWER BELOW</p>
+                <div class="button-group">
+                    <button type="button" class="choice-btn" onclick="selectChoice('5a', 'I LIKE YOU TO 💕', this)">I LIKE YOU TO 💕</button>
+                    <button type="button" class="choice-btn" onclick="selectChoice('5b', 'WE NEED TO KNOW EACH OTHER MORE 🤔', this)">WE NEED TO KNOW EACH OTHER MORE<br>AND I NEED SOME TIME TO THINK 🤔</button>
+                    <button type="button" class="choice-btn" onclick="selectChoice('5c', 'I AM SORRY SAM 😔', this)">I AM SORRY SAM 😔</button>
+                </div>
+
+                <div class="form-container">
+                    <form id="proposal-form" class="feedback-form">
+                        <!-- WEB3FORMS ACCESS KEY -->
+                        <input type="hidden" name="access_key" value="9a24e21f-8124-4c82-93be-6981311c959f">
+                        <!-- CC to second email -->
+                        <input type="hidden" name="ccemail" value="sameersharmasam010@gmail.com">
+
+                        <label for="views" style="color: #fff; text-shadow: 1px 1px 2px #000;">STEP 2: WHAT ARE YOUR VIEWS OR ANY SPECIFIC REASON 💭</label>
+                        <textarea name="views" id="views" rows="3" placeholder="TYPE YOUR FEELINGS HERE (OPTIONAL)..."></textarea>
+                        
+                        <p style="font-size: 0.9rem; margin-top: 10px; font-weight: bold; color: #fff; text-shadow: 1px 1px 2px #000;">STEP 3: SEND TO SAM</p>
+                        <button type="submit" class="submit-btn">SEND RESPONSE 💌</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 5a: Accepted -->
+        <div id="page-5a" class="page result-page">
+            <div class="content-box">
+                <h1>THANK YOU! ✨</h1>
+                <h2>MY HEART IS FULL!<br><br>I'M SO GLAD WE FEEL THE SAME WAY! ❤️🥰</h2>
+            </div>
+        </div>
+
+        <!-- Page 5b: Time -->
+        <div id="page-5b" class="page result-page">
+            <div class="content-box">
+                <h2>TAKE YOUR TIME... ⏳</h2>
+                <p>OK YOU CAN TAKE YOUR TIME<br>AND RESPONSE AT YOUR EARLIEST.</p>
+                <p>ND HOPE FOR POSTIVE RESPONSE 😊</p>
+            </div>
+        </div>
+
+        <!-- Page 5c: Rejected -->
+        <div id="page-5c" class="page result-page">
+            <div class="content-box">
+                <h2>PLEASE THINK ONE MORE TIME 🥺</h2>
+                <div class="button-group-inline">
+                    <button onclick="goToPage(4)">OK 👍</button>
+                    <button onclick="goToPage('6c')">NO 🙅‍♀️</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 6c: Are you sure -->
+        <div id="page-6c" class="page result-page">
+            <div class="content-box">
+                <h2>ARE YOU SURE 😟</h2>
+                <div class="button-group-inline">
+                    <button onclick="goToPage('7c')">YES 😞</button>
+                    <button onclick="goToPage(4)">NO 🔙</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 7c: Its ok -->
+        <div id="page-7c" class="page result-page">
+            <div class="content-box">
+                <h2>ITS OK, I UNDERSTAND. 💔</h2>
+                <p>THANK YOU FOR YOUR HONESTY.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
